@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="diamondclaim"
+version="2.0.0"
+displayName="DiamondClaim"
+description="Protection de chunks contre 10 diamants."
+[[dependencies.diamondclaim]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
