@@ -1,4 +1,4 @@
-name: Compiler DiamondClaim
+name: Compiler DiamondClaim 2.0
 
 on:
   push:
@@ -24,12 +24,12 @@ jobs:
           gradle-version: '8.1.1'
 
       - name: Compiler le mod
-        working-directory: DiamondClaim
+        working-directory: DiamondClaim-2.0-source/DiamondClaim
         run: gradle build
 
       - name: Exporter le fichier JAR
         uses: actions/upload-artifact@v4
         with:
           name: DiamondClaim-2.0.0
-          path: DiamondClaim/build/libs/*.jar
+          path: DiamondClaim-2.0-source/DiamondClaim/build/libs/*.jar
           if-no-files-found: error
